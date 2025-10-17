@@ -1,0 +1,39 @@
+# 🧠 Environment variables
+.env
+*.env
+
+# 🧰 Python virtual environment
+venv/
+env/
+__pycache__/
+*.pyc
+
+# 📦 Dependency / build files
+*.log
+*.sqlite3
+*.db
+.DS_Store
+
+# 🚀 IDE / Editor files
+.vscode/
+.idea/
+*.swp
+
+# 🧑‍💻 OS & cache files
+Thumbs.db
+*.bak
+*.tmp
+
+# 🐳 Docker
+*.pid
+*.seed
+*.dockerfile
+docker-compose.override.yml
+
+# 📜 Jupyter / notebooks
+.ipynb_checkpoints
+
+# 🔒 Supabase keys or credentials backups
+supabase_key.txt
+credentials.json
+supabase_credentials/
